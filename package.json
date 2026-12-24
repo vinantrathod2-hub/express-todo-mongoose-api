@@ -1,0 +1,24 @@
+{
+  "name": "express-todo-mongoose-api",
+  "version": "1.0.0",
+  "description": "Express to-do REST API integrated with MongoDB using Mongoose for persistent storage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "verify": "node scripts/verify-persistence.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "todo",
+    "rest-api"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mongoose": "^8.13.2"
+  }
+}
